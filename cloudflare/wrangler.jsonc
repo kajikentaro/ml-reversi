@@ -1,0 +1,8 @@
+{
+  "name": "reversi",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "reversi.kajindowsxp.com/*", "zone_name": "kajindowsxp.com" }],
+  "observability": { "enabled": true }
+}
